@@ -47,3 +47,8 @@ Mahim Mridha is a Digital Marketer and Graphic Designer based in Savar, Dhaka, B
 ## License
 
 MIT — free to use, copy and modify. See [LICENSE](LICENSE).
+
+## More free tools
+
+- [Social Size Studio](https://mahimmridha01.github.io/social-size-studio/) one image cropped for every social platform size, with focal point, safe zones and brand colours.
+
